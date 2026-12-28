@@ -1,0 +1,5 @@
+IMPORTS
+    SetProcessDPIAware=USER32.SetProcessDPIAware
+    SetDCBrushColor=GDI32.SetDCBrushColor
+    SetDCPenColor=GDI32.SetDCPenColor
+    joyGetPosEx=WINMM.joyGetPosEx
