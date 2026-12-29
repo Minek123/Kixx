@@ -1,5 +1,7 @@
 # Kixx
 
+https://www.minek.com/kixx/
+
 Kixx is a Qix-style game for Windows. Claim parts of the board while avoiding the moving hazard.
 
 ## Build
